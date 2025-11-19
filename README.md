@@ -1,20 +1,27 @@
 # 🌍 Climate Action Simulator
 
-An engaging, educational game designed for kids to learn about climate change and environmental solutions through interactive, fun gameplay!
+### Advanced Educational Game for Grades 6-12
+
+An engaging, sophisticated strategy game designed for middle and high school students to learn about climate change, systems thinking, and environmental solutions through interactive gameplay!
 
 ## 🎮 About the Game
 
-**Climate Action Simulator** is a gamified learning experience where young players (ages 11-16) become climate heroes! Players take on the role of a city planner or community leader, making strategic decisions to reduce carbon footprints, improve air quality, and create sustainable communities.
+**Climate Action Simulator** is a comprehensive gamified learning experience where students (grades 6-12) become climate leaders! Players take on the role of a city planner or community leader, making strategic decisions to reduce carbon footprints, improve air quality, protect biodiversity, and build sustainable economies while navigating real-world challenges and trade-offs.
+
+**📖 See [ENHANCEMENTS.md](./ENHANCEMENTS.md) for detailed documentation of all advanced features!**
 
 ### Key Features
 
-- 🎯 **Turn-Based Strategy Gameplay**: Make smart choices each turn to improve your city
-- 🌳 **Multiple Climate Actions**: Plant trees, build solar panels, create bike lanes, and more!
-- 📊 **Real-Time Metrics**: Track CO₂ levels, air quality, biodiversity, happiness, and clean energy
-- 🎨 **Beautiful Visualizations**: Watch your city transform as you make positive changes
-- 💡 **Educational Pop-ups**: Learn fun facts about every action you take
-- 🗺️ **Three Difficulty Levels**: From beginner-friendly to advanced challenges
-- 📱 **Mobile-Friendly**: Play on any device!
+- 🎯 **Advanced Turn-Based Strategy**: Balance 8 environmental and economic metrics
+- 🌳 **30+ Climate Actions**: From solar panels to carbon capture, across 8 categories
+- 📊 **Comprehensive Metrics**: Track CO₂, air quality, biodiversity, happiness, energy, economy, water, and temperature
+- 🎲 **Random Events System**: Handle 15+ disasters, opportunities, and challenges
+- 🏆 **Achievement System**: Unlock 14 achievements through different strategies
+- 🔬 **Research & Progression**: Unlock advanced technologies as you gain expertise
+- 💡 **Deep Educational Content**: Four-tab system with science, real-world examples, and impact data
+- 📰 **News Feed**: Track your actions and their consequences over time
+- 🗺️ **Four Detailed Scenarios**: From suburban towns to vulnerable island nations
+- 📱 **Mobile-Friendly**: Fully responsive design for any device
 
 ## 🚀 Getting Started
 
