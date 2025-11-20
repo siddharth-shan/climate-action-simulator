@@ -5,6 +5,7 @@ import MetricsPanel from './MetricsPanel';
 import ActionsPanel from './ActionsPanel';
 import CityVisualization from './CityVisualization';
 import EducationalPopup from './EducationalPopup';
+import EventPopup from './EventPopup';
 import GameResult from './GameResult';
 import { motion } from 'framer-motion';
 
@@ -17,9 +18,13 @@ export default function GameBoard() {
     performAction,
     nextTurn,
     showEducationalPopup,
-    currentFunFact,
+    currentAction,
     closeFunFact,
     gameStatus,
+    currentEvent,
+    showEventPopup,
+    handleEventChoice,
+    closeEvent,
   } = useGameStore();
 
   if (!scenario) return null;
@@ -120,8 +125,16 @@ export default function GameBoard() {
       {/* Educational Popup */}
       <EducationalPopup
         show={showEducationalPopup}
-        funFact={currentFunFact}
+        action={currentAction}
         onClose={closeFunFact}
+      />
+
+      {/* Event Popup */}
+      <EventPopup
+        show={showEventPopup}
+        event={currentEvent}
+        onChoice={handleEventChoice}
+        onClose={closeEvent}
       />
     </div>
   );
